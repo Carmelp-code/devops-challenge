@@ -1,4 +1,3 @@
-# F5 DevOps Intern Challenge
 
 You inherited a three-container service from a teammate who left. It doesn't
 build, the containers can't talk to each other, the tests fail, and CI is
